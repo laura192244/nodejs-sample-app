@@ -1,0 +1,10 @@
+
+services:
+  web:
+    image: laura44/nodejs-sample-app:latest
+    container_name: sample-web
+    ports:
+      - "3000:3000"
+    environment:
+      - PORT=3000
+    restart: unless-stopped
